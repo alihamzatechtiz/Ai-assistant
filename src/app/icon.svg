@@ -1,0 +1,91 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#04141c"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+
+    <!-- Outer glow -->
+    <radialGradient id="outerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#2fd8ff" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#2fd8ff" stop-opacity="0.55"/>
+      <stop offset="85%" stop-color="#18a9e6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0a4d70" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sphere base gradient (gives it 3D roundness) -->
+    <radialGradient id="sphereBase" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#eafcff"/>
+      <stop offset="18%" stop-color="#8fe9ff"/>
+      <stop offset="42%" stop-color="#2fbdf0"/>
+      <stop offset="70%" stop-color="#0f7fc9"/>
+      <stop offset="100%" stop-color="#053a5e"/>
+    </radialGradient>
+
+    <!-- Rim light -->
+    <radialGradient id="rimLight" cx="50%" cy="50%" r="50%">
+      <stop offset="80%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="93%" stop-color="#bdf3ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </radialGradient>
+
+    <!-- Top-left specular highlight -->
+    <radialGradient id="specular" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft blur for internal swirls -->
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="softBlurSmall" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glowBlur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+
+    <!-- Clip to sphere so internal swirls stay inside -->
+    <clipPath id="sphereClip">
+      <circle cx="200" cy="200" r="140"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="400" height="400" fill="url(#bgGrad)"/>
+
+  <!-- Outer ambient glow -->
+  <circle cx="200" cy="200" r="185" fill="url(#outerGlow)" filter="url(#glowBlur)"/>
+
+  <!-- Sphere base -->
+  <circle cx="200" cy="200" r="140" fill="url(#sphereBase)"/>
+
+  <!-- Internal swirls / veins, clipped inside sphere -->
+  <g clip-path="url(#sphereClip)" filter="url(#softBlur)" opacity="0.85">
+    <path d="M 90 190 C 130 160, 150 210, 190 195 C 230 180, 250 220, 300 200"
+          stroke="#bff3ff" stroke-width="14" fill="none" opacity="0.5"/>
+    <path d="M 80 240 C 120 260, 160 230, 200 250 C 240 270, 260 240, 310 255"
+          stroke="#ff9ee0" stroke-width="10" fill="none" opacity="0.35"/>
+    <path d="M 100 280 C 140 260, 170 300, 210 285 C 240 275, 270 300, 300 280"
+          stroke="#ffd1f0" stroke-width="8" fill="none" opacity="0.3"/>
+    <path d="M 95 150 C 130 130, 160 165, 195 150 C 225 137, 250 160, 290 145"
+          stroke="#e8fbff" stroke-width="10" fill="none" opacity="0.4"/>
+    <ellipse cx="230" cy="230" rx="35" ry="22" fill="#0a5a86" opacity="0.4" filter="url(#softBlurSmall)"/>
+    <ellipse cx="150" cy="250" rx="28" ry="18" fill="#083f63" opacity="0.35" filter="url(#softBlurSmall)"/>
+  </g>
+
+  <!-- Specular highlight (top-left) -->
+  <ellipse cx="150" cy="140" rx="55" ry="42" fill="url(#specular)" clip-path="url(#sphereClip)"/>
+
+  <!-- Secondary smaller highlight -->
+  <ellipse cx="235" cy="150" rx="18" ry="12" fill="#ffffff" opacity="0.55" filter="url(#softBlurSmall)" clip-path="url(#sphereClip)"/>
+
+  <!-- Rim / edge light to sell the glass/glow edge -->
+  <circle cx="200" cy="200" r="140" fill="url(#rimLight)"/>
+
+  <!-- Subtle outer stroke to define sphere edge -->
+  <circle cx="200" cy="200" r="140" fill="none" stroke="#bdf3ff" stroke-width="1.5" opacity="0.4"/>
+</svg>

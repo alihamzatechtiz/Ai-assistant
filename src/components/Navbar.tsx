@@ -1,9 +1,8 @@
 "use client";
 
-import Image from "next/image";
+import { site } from "@/lib/site";
 import Link from "next/link";
 import { useState } from "react";
-import { site } from "@/lib/site";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -12,7 +11,6 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-outline bg-background/80 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link href="/" className="flex items-center gap-2.5 text-lg font-semibold tracking-tight">
-          <Image src="/orb.svg" alt="" width={26} height={26} className="drop-shadow-[0_0_10px_rgba(0,212,255,0.6)]" />
           {site.name}
         </Link>
 

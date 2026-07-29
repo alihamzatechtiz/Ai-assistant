@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "AI Assistant — Your Personal AI Assistant",
   description:
     "AI Assistant is a personal AI assistant that helps you capture, organize, and remember what matters — from notes and photos to contacts and places.",
+  icons: {
+    icon: "/orb.svg",
+  },
 };
 
 export default function RootLayout({

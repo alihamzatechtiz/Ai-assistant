@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import PageHeader from "@/components/PageHeader";
-import DeleteAccountForm from "@/components/DeleteAccountForm";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -13,7 +12,7 @@ export default function DeleteAccountPage() {
     <div>
       <PageHeader
         title="Delete Your Account"
-        subtitle="We're sorry to see you go. Submit a request below and we'll permanently delete your account and data."
+        subtitle="We're sorry to see you go. Here's what you need to know."
       />
 
       <section className="mx-auto max-w-2xl px-6 py-20">
@@ -32,19 +31,18 @@ export default function DeleteAccountPage() {
           </p>
         </div>
 
-        <div className="rounded-2xl border border-outline bg-surface/60 p-6 sm:p-8">
-          <DeleteAccountForm />
-        </div>
-
-        <p className="mt-10 text-center text-sm text-muted">
-          Prefer email? Send your request directly to{" "}
+        <div className="rounded-2xl border border-outline bg-surface/60 p-6 text-center sm:p-8">
+          <h2 className="text-lg font-medium">Ready to delete your account?</h2>
+          <p className="mt-2 text-sm text-muted">
+            If you want to delete your account, contact us at
+          </p>
           <a
             href={`mailto:${site.supportEmail}`}
-            className="text-primary-light underline underline-offset-4"
+            className="mt-3 inline-block text-lg font-medium text-primary-light underline underline-offset-4"
           >
             {site.supportEmail}
           </a>
-        </p>
+        </div>
       </section>
     </div>
   );
