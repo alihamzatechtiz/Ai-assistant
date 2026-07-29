@@ -23,7 +23,7 @@ export default function DeleteAccountForm() {
       }}
     >
       <div>
-        <label htmlFor="email" className="mb-1 block text-sm text-white/70">
+        <label htmlFor="email" className="mb-1 block text-sm text-muted">
           Account Email
         </label>
         <input
@@ -32,13 +32,13 @@ export default function DeleteAccountForm() {
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full rounded-lg border border-white/15 bg-transparent px-4 py-3 text-sm outline-none focus:border-white/40"
+          className="w-full rounded-lg border border-outline bg-surface px-4 py-3 text-sm outline-none transition focus:border-primary"
           placeholder="you@example.com"
         />
       </div>
 
       <div>
-        <label htmlFor="reason" className="mb-1 block text-sm text-white/70">
+        <label htmlFor="reason" className="mb-1 block text-sm text-muted">
           Reason (optional)
         </label>
         <textarea
@@ -46,18 +46,18 @@ export default function DeleteAccountForm() {
           rows={4}
           value={reason}
           onChange={(e) => setReason(e.target.value)}
-          className="w-full resize-none rounded-lg border border-white/15 bg-transparent px-4 py-3 text-sm outline-none focus:border-white/40"
+          className="w-full resize-none rounded-lg border border-outline bg-surface px-4 py-3 text-sm outline-none transition focus:border-primary"
           placeholder="Let us know why you're leaving (optional)"
         />
       </div>
 
-      <label className="flex items-start gap-3 text-sm text-white/70">
+      <label className="flex items-start gap-3 text-sm text-muted">
         <input
           type="checkbox"
           required
           checked={confirmed}
           onChange={(e) => setConfirmed(e.target.checked)}
-          className="mt-1"
+          className="mt-1 accent-danger"
         />
         I understand this will permanently delete my account and all
         associated data, and this action cannot be undone.
@@ -66,7 +66,7 @@ export default function DeleteAccountForm() {
       <button
         type="submit"
         disabled={!confirmed}
-        className="mt-2 rounded-full bg-red-600 px-6 py-3 text-sm font-medium text-white transition hover:bg-red-500 disabled:cursor-not-allowed disabled:opacity-40"
+        className="mt-2 rounded-full bg-danger px-6 py-3 text-sm font-medium text-white transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
       >
         Request Account Deletion
       </button>

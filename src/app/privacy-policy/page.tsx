@@ -3,8 +3,8 @@ import PageHeader from "@/components/PageHeader";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — Life AI",
-  description: "How Life AI collects, uses, and protects your data.",
+  title: "Privacy Policy — AI Assistant",
+  description: "How AI Assistant collects, uses, and protects your data.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -15,10 +15,10 @@ export default function PrivacyPolicyPage() {
         subtitle="Last updated: July 29, 2026"
       />
 
-      <section className="mx-auto max-w-3xl px-6 py-16 text-white/70">
+      <section className="mx-auto max-w-3xl px-6 py-16 text-muted">
         <div className="flex flex-col gap-10">
           <div>
-            <h2 className="text-xl font-semibold text-white">Overview</h2>
+            <h2 className="text-xl font-semibold text-foreground">Overview</h2>
             <p className="mt-3 leading-relaxed">
               This Privacy Policy explains how {site.name} (&quot;we&quot;,
               &quot;us&quot;, or &quot;our&quot;) collects, uses, and protects
@@ -30,31 +30,31 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">
+            <h2 className="text-xl font-semibold text-foreground">
               Information We Collect
             </h2>
             <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed">
               <li>
-                <span className="text-white">Account information:</span>{" "}
+                <span className="text-foreground">Account information:</span>{" "}
                 such as your name, email address, and profile picture.
               </li>
               <li>
-                <span className="text-white">Content you create:</span>{" "}
+                <span className="text-foreground">Content you create:</span>{" "}
                 voice recordings, photos, documents, and notes you capture
                 within the App.
               </li>
               <li>
-                <span className="text-white">Contacts:</span> if you choose
+                <span className="text-foreground">Contacts:</span> if you choose
                 to grant access, we import contact details to help you
                 organize people within the App.
               </li>
               <li>
-                <span className="text-white">Location data:</span> if you
+                <span className="text-foreground">Location data:</span> if you
                 grant permission, we use your location to tag captures and
                 provide location-aware features.
               </li>
               <li>
-                <span className="text-white">Device information:</span>{" "}
+                <span className="text-foreground">Device information:</span>{" "}
                 device type, operating system, and app usage data for
                 diagnostics and improvement.
               </li>
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">
+            <h2 className="text-xl font-semibold text-foreground">
               How We Use Your Information
             </h2>
             <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed">
@@ -74,7 +74,7 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">
+            <h2 className="text-xl font-semibold text-foreground">
               How We Store and Protect Your Data
             </h2>
             <p className="mt-3 leading-relaxed">
@@ -88,7 +88,7 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">
+            <h2 className="text-xl font-semibold text-foreground">
               Sharing of Information
             </h2>
             <p className="mt-3 leading-relaxed">
@@ -100,13 +100,13 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">Your Rights</h2>
+            <h2 className="text-xl font-semibold text-foreground">Your Rights</h2>
             <p className="mt-3 leading-relaxed">
               You may access, update, or delete your personal information at
               any time from within the App, or by visiting our{" "}
               <a
                 href="/delete-account"
-                className="text-white underline underline-offset-4"
+                className="text-primary-light underline underline-offset-4"
               >
                 Delete Account
               </a>{" "}
@@ -115,7 +115,7 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">
+            <h2 className="text-xl font-semibold text-foreground">
               Children&apos;s Privacy
             </h2>
             <p className="mt-3 leading-relaxed">
@@ -126,7 +126,7 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">
+            <h2 className="text-xl font-semibold text-foreground">
               Changes to This Policy
             </h2>
             <p className="mt-3 leading-relaxed">
@@ -137,13 +137,13 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-semibold text-white">Contact Us</h2>
+            <h2 className="text-xl font-semibold text-foreground">Contact Us</h2>
             <p className="mt-3 leading-relaxed">
               If you have any questions about this Privacy Policy, please
               contact us at{" "}
               <a
                 href={`mailto:${site.supportEmail}`}
-                className="text-white underline underline-offset-4"
+                className="text-primary-light underline underline-offset-4"
               >
                 {site.supportEmail}
               </a>

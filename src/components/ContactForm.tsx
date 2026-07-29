@@ -23,7 +23,7 @@ export default function ContactForm() {
       }}
     >
       <div>
-        <label htmlFor="name" className="mb-1 block text-sm text-white/70">
+        <label htmlFor="name" className="mb-1 block text-sm text-muted">
           Name
         </label>
         <input
@@ -32,13 +32,13 @@ export default function ContactForm() {
           required
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full rounded-lg border border-white/15 bg-transparent px-4 py-3 text-sm outline-none focus:border-white/40"
+          className="w-full rounded-lg border border-outline bg-surface px-4 py-3 text-sm outline-none transition focus:border-primary"
           placeholder="Your name"
         />
       </div>
 
       <div>
-        <label htmlFor="email" className="mb-1 block text-sm text-white/70">
+        <label htmlFor="email" className="mb-1 block text-sm text-muted">
           Email
         </label>
         <input
@@ -47,13 +47,13 @@ export default function ContactForm() {
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full rounded-lg border border-white/15 bg-transparent px-4 py-3 text-sm outline-none focus:border-white/40"
+          className="w-full rounded-lg border border-outline bg-surface px-4 py-3 text-sm outline-none transition focus:border-primary"
           placeholder="you@example.com"
         />
       </div>
 
       <div>
-        <label htmlFor="message" className="mb-1 block text-sm text-white/70">
+        <label htmlFor="message" className="mb-1 block text-sm text-muted">
           Message
         </label>
         <textarea
@@ -62,14 +62,14 @@ export default function ContactForm() {
           rows={5}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          className="w-full resize-none rounded-lg border border-white/15 bg-transparent px-4 py-3 text-sm outline-none focus:border-white/40"
+          className="w-full resize-none rounded-lg border border-outline bg-surface px-4 py-3 text-sm outline-none transition focus:border-primary"
           placeholder="How can we help?"
         />
       </div>
 
       <button
         type="submit"
-        className="mt-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition hover:bg-white/90"
+        className="mt-2 rounded-full bg-brand-gradient px-6 py-3 text-sm font-medium text-background transition hover:opacity-90"
       >
         Send Message
       </button>

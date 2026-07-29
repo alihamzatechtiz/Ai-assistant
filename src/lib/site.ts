@@ -1,7 +1,7 @@
 export const site = {
-  name: "Life AI",
+  name: "AI Assistant",
   tagline: "Your personal AI assistant, everywhere you are.",
-  supportEmail: "support@lifeai.app",
+  supportEmail: "support@aiassistant.app",
   navLinks: [
     { href: "/", label: "Home" },
     { href: "/features", label: "Features" },

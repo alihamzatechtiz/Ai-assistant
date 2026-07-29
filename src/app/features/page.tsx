@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import PageHeader from "@/components/PageHeader";
 
 export const metadata: Metadata = {
-  title: "Features — Life AI",
-  description: "Explore everything Life AI can do for you.",
+  title: "Features — AI Assistant",
+  description: "Explore everything AI Assistant can do for you.",
 };
 
 const featureGroups = [
@@ -38,7 +38,7 @@ const featureGroups = [
       {
         title: "Contacts Sync",
         description:
-          "Import your contacts so Life AI can help you keep track of people and conversations.",
+          "Import your contacts so AI Assistant can help you keep track of people and conversations.",
       },
       {
         title: "Location Tagging",
@@ -74,24 +74,24 @@ export default function FeaturesPage() {
     <div>
       <PageHeader
         title="Features"
-        subtitle="Everything Life AI does to help you capture, organize, and remember what matters."
+        subtitle="Everything AI Assistant does to help you capture, organize, and remember what matters."
       />
 
       <section className="mx-auto max-w-6xl px-6 py-20">
         <div className="flex flex-col gap-16">
           {featureGroups.map((group) => (
             <div key={group.category}>
-              <h2 className="text-xl font-semibold tracking-tight text-white/80">
+              <h2 className="text-xl font-semibold tracking-tight text-primary-light">
                 {group.category}
               </h2>
-              <div className="mt-6 grid grid-cols-1 gap-8 sm:grid-cols-3">
+              <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3">
                 {group.items.map((item) => (
                   <div
                     key={item.title}
-                    className="rounded-2xl border border-white/10 p-6 transition hover:border-white/20"
+                    className="rounded-2xl border border-outline bg-surface/60 p-6 transition hover:border-primary/40 hover:bg-surface"
                   >
                     <h3 className="text-lg font-medium">{item.title}</h3>
-                    <p className="mt-2 text-sm text-white/60">
+                    <p className="mt-2 text-sm text-muted">
                       {item.description}
                     </p>
                   </div>
